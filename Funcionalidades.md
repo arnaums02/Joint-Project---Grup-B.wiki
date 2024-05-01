@@ -9,29 +9,83 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
 - [Introducción](#introducción)
 - [Tipos de usuario](#tipos-de-usuario)
   * [Personal de habitaciones](#personal-de-habitaciones)
+  * [Personal de restaurante](#personal-de-restaurante)
+  * [Personal de limpieza](#personal-de-limpieza)
+
 - [Funcionalidades](#funcionalidades)
   * [Inicio de sesión](#inicio-de-sesión)
+
   * [Habitaciones](#habitaciones)
     * [Obtención de habitaciones disponibles](#obtención-de-habitaciones-disponibles)
     * [Realización de reserva de habitación](#realización-de-reserva-de-habitación)
+    * [Obtención de reservas de habitaciones](#obtención-de-reservas-de-habitaciones)
+    * [Realización del check-in y el check-out](#realización-del-check-in-y-el-check-out)
+
   * [Restaurante](#restaurante)
     * [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
     * [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
     * [Obtener información sobre las reservas de mesas](#obtener-información-sobre-las-reservas-de-mesas)
     * [Obtener pedidos realizados](#obtener-pedidos-realizados)
+
   * [Pagos](#pagos)
     * [Obtener pagos pendientes](#obtener-pagos-pendientes)
     * [Pagar un pago pendiente](#pagar-un-pago-pendiente)
     * [Añadir un pago pendiente](#añadir-un-pago-pendiente)
     * [Obtener los pagos realizados](#obtener-los-pagos-realizados)
 
+  * [Limpieza](#limpieza)
+    * [Limpieza pendiente](#limpieza-pendiente)
+    * [Limpieza finalizada](#limpieza-finalizada)
+
 
 # Tipos de usuario
-## [Personal de habitaciones](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-habitaciones)
+## Personal de habitaciones
 
 El personal de habitaciones puede realizar tareas relacionadas con las habitaciones (Obtener las habitaciones disponibles, realizar reservas, hacer check-ins y check-outs, etc). También puede realizar reservas de mesas del restaurante y obtener las mesas disponibles, así como realizar cobros, ver los cobros pendientes y los realizados.
 
+* [Obtención de habitaciones disponibles](#obtención-de-habitaciones-disponibles)
+* [Realización de reserva de habitación](#realización-de-reserva-de-habitación)
+* [Obtención de reservas de habitaciones](#obtención-de-reservas-de-habitaciones)
+* [Realización del check-in y el check-out](#realización-del-check-in-y-el-check-out)
+* [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
+* [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
+* [Obtener información sobre las reservas de mesas](#obtener-información-sobre-las-reservas-de-mesas)
+* [Obtener pagos pendientes](#obtener-pagos-pendientes)
+* [Pagar un pago pendiente](#pagar-un-pago-pendiente)
+* [Añadir un pago pendiente](#añadir-un-pago-pendiente)
+* [Obtener los pagos realizados](#obtener-los-pagos-realizados)
+
+
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/627c4a7c-68e0-498d-936a-27a6aa06b605)
+
+## Personal de restaurante
+
+El personal de restaurante es el encargado de gestionar el servicio de restauración del hotel. Tienen las funciones de realizar reservas, obtener las mesas disponibles, añadir y consultar pedidos de los clientes y realizar pagos.
+
+
+* [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
+* [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
+* [Obtener información sobre las reservas de mesas](#obtener-información-sobre-las-reservas-de-mesas)
+* [Obtener pedidos realizados](#obtener-pedidos-realizados)
+* [Obtener pagos pendientes](#obtener-pagos-pendientes)
+* [Pagar un pago pendiente](#pagar-un-pago-pendiente)
+* [Añadir un pago pendiente](#añadir-un-pago-pendiente)
+* [Obtener los pagos realizados](#obtener-los-pagos-realizados)
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/6baf4409-99a8-4475-9734-26c960d3edd3)
+ 
+
+## Personal de limpieza
+
+El personal de limpieza se encarga de limpiar las habitaciones del hotel y las instalaciones. Tienen acceso a la lista de habitaciones pendientes de limpiar y las habitaciones ya limpiadas.
+
+
+* [Limpieza pendiente](#limpieza-pendiente)
+* [Limpieza finalizada](#limpieza-finalizada)
+
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/94e35185-b22c-4439-ad79-c0281ec7b24d)
+
 
 
 # Funcionalidades
@@ -61,6 +115,36 @@ Tras esto, se mostrarán todas las habitaciones que concuerdan con la búsqueda 
 Esta función permite reservar una determinada habitación para un cliente que la necesite. Para ello, deberemos obtener las habitaciones que cumplan con los requisitos aportados por el cliente, y deberemos seleccionar una de las habitaciones pulsando el botón ``Reservar``. Ahora se deberá rellenar el formulario con los datos necesarios, y se realizará la reserva.
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/4e7acab1-7757-4520-8181-9311f11648c8)
+
+### Obtención de reservas de habitaciones
+
+Esta función permite obtener todas las reservas realizadas actualmente. Para ello deberemos ir al apartado de ``Habitaciones reservadas``, donde aparecerán todas las habitaciones que se encuentran reservadas.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/b521b758-cfb8-4272-bffb-2ca3479614c8)
+
+Dándole a ``Ver detalles`` veremos los detalles específicos de dicha reserva.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/efae979f-3240-48d2-bd28-2874c1d02c00)
+
+Por otro lado, podremos cancelar la reserva pulsando en ``Cancelar``, y todas las reservas canceladas las veremos en el apartado de ``Reservas canceladas``.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/d32b2cd0-6dc8-4eb8-ab2a-741addbed9c2)
+
+Estas reservas podremos volver a activarlas, y además podremos también acceder a toda la información que poseen.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/110f9dd7-76d7-4cac-a9a5-611758cb9625)
+
+### Realización del check-in y el check-out
+
+Esta función permite marcar como realizado el check-in y check-out de una reserva. Para ello deberemos obtener las reservas actuales, y acceder a la información de la reserva que nos interese. Allí, deberemos presionar el botón de check-in para marcarlo como realizado.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/d499b3a7-e293-4c93-85f7-df8e37a92709)
+
+Además, podremos marcar como realizado el check-out (no está permitido realizar el check-out antes del check-in). Cuando se realiza el check-out, la reserva desaparece de la lista de reservas activas, y se marca automáticamente como pendiente de limpieza.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/fa2bc024-0be8-4f28-8d39-0ed90bd544a0)
+
+
 
 ## Restaurante
 
@@ -145,3 +229,21 @@ Ahora deberemos seleccionar el cliente deseado para ver sus pagos realizados.
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/0c6d8e1b-7fdd-415c-92e4-1b216a29fe84)
 
 
+## Limpieza
+
+### Limpieza pendiente
+
+Esta función permite obtener todas las limpiezas pendientes, ordenadas por planta. Para ello, deberemos acceder al apartado de ``Limpieza pendiente`` y seleccionar el piso deseado, donde nos aparecerán todas las habitaciones por limpiar.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/870a2a32-cb4d-419e-b6e1-87027ec93dde)
+
+Ahora podremos marcar una habitación como limpiada, desapareciendo de entre las pendientes de limpieza.
+
+
+### Limpieza finalizada
+
+Esta función permite obtener todas las limpiezas realizadas. Para ello deberemos acceder al apartado de ``Limpieza finalizada``, y seleccionar la planta deseada.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/a695ce37-7160-4968-aee1-b8d6c6da9fe1)
+
+En caso de que queramos volver a marcar una habitación como pendiente de limpieza (porque se ha marcado por error, o porque se tiene que volver a limpiar o cualquier otro percance) solo deberemos pulsar el botón ``Marcar como pendiente``. La habitación volverá a marcarse como pendiente de limpieza.
