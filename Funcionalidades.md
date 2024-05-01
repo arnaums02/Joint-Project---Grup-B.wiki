@@ -1,3 +1,8 @@
+# Wiki del Joint Project: Hotel Las Palmeras
+
+¡Bienvenido a la wiki del proyecto de aplicación web para el hotel Las Palmeras! Aquí encontrarás toda la documentación relacionada con el desarrollo, las características, y las decisiones de diseño de nuestra aplicación.
+
+
 # Introducción
 
 La aplicación web destinada para el hotel Las Palmeras consta de diversas funcionalidades, y dependiendo del tipo de empleado tendrá acceso a unas o a otras. En el siguiente diagrama podemos ver todas las funcionalidades planteadas, que deberán implementarse a lo largo del proceso de desarrollo.
