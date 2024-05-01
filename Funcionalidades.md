@@ -10,6 +10,7 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
 - [Tipos de usuario](#tipos-de-usuario)
   * [Personal de habitaciones](#personal-de-habitaciones)
 - [Funcionalidades](#funcionalidades)
+  * [Inicio de sesión](#inicio-de-sesión)
   * [Obtención de habitaciones disponibles](#obtención-de-habitaciones-disponibles)
   * [Realización de reserva de habitación](#realización-de-reserva-de-habitación)
 
@@ -17,7 +18,19 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
 # Tipos de usuario
 ## [Personal de habitaciones](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-habitaciones)
 
+El personal de habitaciones puede realizar tareas relacionadas con las habitaciones (Obtener las habitaciones disponibles, realizar reservas, hacer check-ins y check-outs, etc). También puede realizar reservas de mesas del restaurante y obtener las mesas disponibles, así como realizar cobros, ver los cobros pendientes y los realizados.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/627c4a7c-68e0-498d-936a-27a6aa06b605)
+
+
 # Funcionalidades
+
+## Inicio de sesión
+
+Para utilizar la aplicación web, es necesario que el usuario se identifique, introduciendo el correo y contraseñas asociados a su cuenta. Las cuentas de empleados solo podrán ser creadas por un administrador. En función del tipo de usuario con el que se inicie sesión, se tendrá acceso a unas funcionalidades u otras.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/b840cfd2-075d-45ab-a2c9-7d241ec5202c)
+
 
 ## Obtención de habitaciones disponibles
 
@@ -36,5 +49,23 @@ Tras esto, se mostrarán todas las habitaciones que concuerdan con la búsqueda 
 Esta función permite reservar una determinada habitación para un cliente que la necesite. Para ello, deberemos obtener las habitaciones que cumplan con los requisitos aportados por el cliente, y deberemos seleccionar una de las habitaciones pulsando el botón ``Reservar``. Ahora se deberá rellenar el formulario con los datos necesarios, y se realizará la reserva.
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/4e7acab1-7757-4520-8181-9311f11648c8)
+
+
+## Obtención de mesas disponibles
+
+Esta función permite obtener las mesas del restaurante disponibles para reservar. Para ello, debemos acceder al apartado de ``Mesas disponibles``, dentro del apartado de ``Restaurante``. Aquí, deberemos elegir el día deseado, y el turno horario en el que se quiere reservar la mesa.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/d0debac6-8d99-4bba-81aa-6375d2aef629)
+
+Tras seleccionar el día y hora, obtendremos todas las mesas disponibles y reservadas en ese momento.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/3b5550ac-50f8-46b9-aaad-d45abc4ee3a4)
+
+
+## Reservar mesa en el restaurante
+
+Esta función permite reservar una mesa en el restaurante para un cliente. Para ello, antes deberemos obtener todas las mesas disponibles, y allí clickar en el botón ``Reservar`` en la mesa que deseemos. Tras esto, deberemos rellenar un formulario con todos los datos necesarios para completar la reserva.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/5b48627e-31ae-4d41-8f6a-bb0348072e21)
 
 
