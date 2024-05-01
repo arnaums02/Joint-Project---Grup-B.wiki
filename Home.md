@@ -5,7 +5,7 @@
 ## Índice
 
 - [Introducción](#introducción)
-- [Funcionalidades]()
+- [Funcionalidades](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Funcionalidades)
 - [Personal de habitaciones](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-habitaciones)
 - [Personal de limpieza](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-limpieza)
 - [Personal de restaurante](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-restaurante)
