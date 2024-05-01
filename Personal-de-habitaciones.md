@@ -1,0 +1,1 @@
+El personal de habitaciones es el encargado de gestionar y realizar las reservas de las habitaciones.
