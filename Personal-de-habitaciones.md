@@ -13,4 +13,6 @@ El personal de habitaciones es el encargado de gestionar y realizar las reservas
 
 # Funciones
 
-## [Reserva de habitaciones]()
+## [Obtención de habitaciones disponibles]()
+
+El personal de habitaciones obtiene todas las habitaciones disponibles en un rango de tiempo determinado, y buscando un tipo de habitación determinado.
