@@ -13,6 +13,8 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
   * [Inicio de sesión](#inicio-de-sesión)
   * [Obtención de habitaciones disponibles](#obtención-de-habitaciones-disponibles)
   * [Realización de reserva de habitación](#realización-de-reserva-de-habitación)
+  * [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
+  * [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
 
 
 # Tipos de usuario
