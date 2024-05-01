@@ -1,9 +1,28 @@
-El personal de habitaciones es el encargado de gestionar y realizar las reservas de las habitaciones.
 
 ## Índice
 
-- [Introducción](https://github.com/arnaums02/Joint-Project---Grup-B/wiki)
-- [Personal de habitaciones](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-habitaciones)
-- [Personal de limpieza](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-limpieza)
-- [Personal de restaurante](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-restaurante)
+- [Introducción](#introducción)
+- [Funciones](#funciones)
 
+
+
+## Introducción
+
+El personal de habitaciones es el encargado de gestionar y realizar las reservas de las habitaciones. Además, pueden realizar cobros a los clientes hospedados en el hotel, y realizar reservas de mesas en el restaurante.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Funciones
