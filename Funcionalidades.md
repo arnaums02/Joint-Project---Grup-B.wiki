@@ -6,10 +6,14 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
 
 ## Índice
 
-- [Introducción](https://github.com/arnaums02/Joint-Project---Grup-B/wiki)
-- [Personal de habitaciones](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-habitaciones)
-- [Personal de limpieza](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-limpieza)
-- [Personal de restaurante](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-restaurante)
+- [Introducción](#introducción)
+- [Funcionalidades](#funcionalidades)
+ -[Obtención de habitaciones disponibles](obtención-de-habitaciones-disponibles)
+ -[]()
+ -[]()
+ -[]()
+ -[]()
+ -[]()
 
 
 
