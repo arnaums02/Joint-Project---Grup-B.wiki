@@ -8,12 +8,9 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
 
 - [Introducción](#introducción)
 - [Funcionalidades](#funcionalidades)
- -[Obtención de habitaciones disponibles](obtención-de-habitaciones-disponibles)
- -[]()
- -[]()
- -[]()
- -[]()
- -[]()
+  * [Obtención de habitaciones disponibles](#obtención-de-habitaciones-disponibles)
+  * [Realización de reserva de habitación](realización-de-reserva-de-habitación)
+
 
 
 
