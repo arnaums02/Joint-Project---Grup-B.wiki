@@ -5,9 +5,9 @@
 ## Índice
 
 - [Introducción](#introduccion)
-- [Personal de habitaciones](#personal-de-habitaciones)
-- [Personal de limpieza](#personal-de-limpieza)
-- [Personal de restaurante](#personal-de-restaurante)
+- [Personal de habitaciones](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-habitaciones)
+- [Personal de limpieza](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-limpieza)
+- [Personal de restaurante](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-restaurante)
 
 
 
