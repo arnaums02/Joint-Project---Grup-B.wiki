@@ -11,11 +11,18 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
   * [Personal de habitaciones](#personal-de-habitaciones)
 - [Funcionalidades](#funcionalidades)
   * [Inicio de sesión](#inicio-de-sesión)
-  * [Obtención de habitaciones disponibles](#obtención-de-habitaciones-disponibles)
-  * [Realización de reserva de habitación](#realización-de-reserva-de-habitación)
-  * [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
-  * [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
-  * [Obtener información sobre las reservas de mesas](#obtener-información-sobre-las-reservas-de-mesas)
+  * [Habitaciones](#habitaciones)
+    * [Obtención de habitaciones disponibles](#obtención-de-habitaciones-disponibles)
+    * [Realización de reserva de habitación](#realización-de-reserva-de-habitación)
+  * [Restaurante](#restaurante)
+    * [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
+    * [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
+    * [Obtener información sobre las reservas de mesas](#obtener-información-sobre-las-reservas-de-mesas)
+  * [Pagos](#pagos)
+    * [Obtener pagos pendientes](#obtener-pagos-pendientes)
+    * [Pagar un pago pendiente](#pagar-un-pago-pendiente)
+    * [Añadir un pago pendiente](#añadir-un-pago-pendiente)
+    * [Obtener los pagos realizados](#obtener-los-pagos-realizados)
 
 
 # Tipos de usuario
@@ -34,8 +41,9 @@ Para utilizar la aplicación web, es necesario que el usuario se identifique, in
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/b840cfd2-075d-45ab-a2c9-7d241ec5202c)
 
+## Habitaciones
 
-## Obtención de habitaciones disponibles
+### Obtención de habitaciones disponibles
 
 Esta función permite obtener todas las habitaciones disponibles para un rango de tiempo determinado, y especificando el tipo de habitación buscado. Para ello, debemos acceder al apartado de ``Habitaciones disponibles`` desde la ``homePage``. Aqui, deberemos seleccionar la fecha de entrada y de salida deseadas por el cliente, y seleccionar el tipo de habitación que este busca.
 
@@ -47,14 +55,15 @@ Tras esto, se mostrarán todas las habitaciones que concuerdan con la búsqueda 
 
 
 
-## Realización de reserva de habitación
+### Realización de reserva de habitación
 
 Esta función permite reservar una determinada habitación para un cliente que la necesite. Para ello, deberemos obtener las habitaciones que cumplan con los requisitos aportados por el cliente, y deberemos seleccionar una de las habitaciones pulsando el botón ``Reservar``. Ahora se deberá rellenar el formulario con los datos necesarios, y se realizará la reserva.
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/4e7acab1-7757-4520-8181-9311f11648c8)
 
+## Restaurante
 
-## Obtención de mesas disponibles
+### Obtención de mesas disponibles
 
 Esta función permite obtener las mesas del restaurante disponibles para reservar. Para ello, debemos acceder al apartado de ``Mesas disponibles``, dentro del apartado de ``Restaurante``. Aquí, deberemos elegir el día deseado, y el turno horario en el que se quiere reservar la mesa.
 
@@ -65,14 +74,14 @@ Tras seleccionar el día y hora, obtendremos todas las mesas disponibles y reser
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/3b5550ac-50f8-46b9-aaad-d45abc4ee3a4)
 
 
-## Reservar mesa en el restaurante
+### Reservar mesa en el restaurante
 
 Esta función permite reservar una mesa en el restaurante para un cliente. Para ello, antes deberemos obtener todas las mesas disponibles, y allí clickar en el botón ``Reservar`` en la mesa que deseemos. Tras esto, deberemos rellenar un formulario con todos los datos necesarios para completar la reserva.
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/5b48627e-31ae-4d41-8f6a-bb0348072e21)
 
 
-## Obtener información sobre las reservas de mesas
+### Obtener información sobre las reservas de mesas
 
 Esta función permite obtener la información acerca de las reservas realizadas en el restaurante. Para ello, se debe acceder al apartado ``Mesas reservadas``, dentro del apartado de ``Restaurante``, y la aplicación nos mostrará todas las reservas realizadas.
 
@@ -81,4 +90,41 @@ Esta función permite obtener la información acerca de las reservas realizadas 
 Ahora solo deberemos darle a ``Consultar reserva`` en la reserva que queramos consultar, y veremos toda la información sobre dicha reserva.
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/a57ac3f4-2132-4246-96d2-3344a086dbb9)
+
+## Pagos
+
+ ### Obtener pagos pendientes
+
+Esta función permite obtener los pagos pendientes de cada cliente. Para ello, deberemos acceder al apartado ``Pagos pendientes``, donde nos aparecerán todos los pagos pendientes de pagar.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/bd49df8f-ebc7-4f9e-8131-1923563aca44)
+
+Ahora deberemos seleccionar el cliente deseado para ver sus pagos pendientes.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/ffbcf75b-a426-4329-80aa-3d22f1a245d6)
+
+
+### Pagar un pago pendiente
+
+Esta función permite marcar como pagado un pago pendiente. Para ello, deberemos acceder a todos los ``Pagos pendientes``, y allí seleccionar el pago que queramos marcar como pagado. Al marcarlo como pagado, el pago se elimina de la lista de pagos pendientes.
+
+### Añadir un pago pendiente
+
+Esta función permite añadir a un cliente un pago pendiente. Para ello, deberemos acceder al apartado de ``Añadir pago``, donde deberemos rellenar la información necesaria para poder añadirle a ese cliente dicho pago.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/da4409fd-4b15-4472-a7ac-794f897b5c6d)
+
+Una vez introducidos los datos, solo deberemos confirmar el pago,
+
+### Obtener los pagos realizados
+
+Esta función permite obtener los pagos realizados de cada cliente. Para ello, deberemos acceder al apartado ``Pagos realizados``, donde nos aparecerán todos los pagos que ya se han pagado.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/fcc4af54-2581-487f-a038-7d112268a312)
+
+
+Ahora deberemos seleccionar el cliente deseado para ver sus pagos realizados.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/0c6d8e1b-7fdd-415c-92e4-1b216a29fe84)
+
 
