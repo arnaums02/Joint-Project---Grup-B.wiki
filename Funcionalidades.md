@@ -4,6 +4,13 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/2d0d9e03-c090-458f-b6eb-306172a35716)
 
-A continuación se detallarán todas las funcionalidades.
+## Índice
+
+- [Introducción](https://github.com/arnaums02/Joint-Project---Grup-B/wiki)
+- [Personal de habitaciones](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-habitaciones)
+- [Personal de limpieza](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-limpieza)
+- [Personal de restaurante](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-restaurante)
+
+
 
 # Funcionalidades
