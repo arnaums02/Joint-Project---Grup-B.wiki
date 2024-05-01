@@ -18,6 +18,7 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
     * [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
     * [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
     * [Obtener información sobre las reservas de mesas](#obtener-información-sobre-las-reservas-de-mesas)
+    * [Obtener pedidos realizados](#obtener-pedidos-realizados)
   * [Pagos](#pagos)
     * [Obtener pagos pendientes](#obtener-pagos-pendientes)
     * [Pagar un pago pendiente](#pagar-un-pago-pendiente)
@@ -90,6 +91,22 @@ Esta función permite obtener la información acerca de las reservas realizadas 
 Ahora solo deberemos darle a ``Consultar reserva`` en la reserva que queramos consultar, y veremos toda la información sobre dicha reserva.
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/a57ac3f4-2132-4246-96d2-3344a086dbb9)
+
+
+
+
+
+### Obtener pedidos realizados
+
+Esta función permite obtener los pedidos realizados en el restaurante. Para ello, deberemos acceder al apartado de ``Pedidos realizados``, donde nos saldrán todos los pedidos que han realizado los clientes.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/a6d03f0c-0e87-408b-a5e5-4c86db7d2838)
+
+Ahora deberemos seleccionar el pedido que queramos ver más en profundidad, y obtendremos todos los datos de dicho pedido.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/8aed0257-8cc6-407b-bb27-34fb218c8ecd)
+
+
 
 ## Pagos
 
