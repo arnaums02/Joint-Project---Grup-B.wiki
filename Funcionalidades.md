@@ -8,14 +8,14 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
 
 - [Introducción](#introducción)
 - [Tipos de usuario](#tipos-de-usuario)
-  * [Personal de habitación](#personal-de-habitación)
+  * [Personal de habitaciones](#personal-de-habitaciones)
 - [Funcionalidades](#funcionalidades)
   * [Obtención de habitaciones disponibles](#obtención-de-habitaciones-disponibles)
   * [Realización de reserva de habitación](#realización-de-reserva-de-habitación)
 
 
 # Tipos de usuario
-## [Personal de habitación]()
+## [Personal de habitaciones](https://github.com/arnaums02/Joint-Project---Grup-B/wiki/Personal-de-habitaciones)
 
 # Funcionalidades
 
