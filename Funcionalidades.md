@@ -15,6 +15,7 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
   * [Realización de reserva de habitación](#realización-de-reserva-de-habitación)
   * [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
   * [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
+  * [Obtener información sobre las reservas de mesas](#obtener-información-sobre-las-reservas-de-mesas)
 
 
 # Tipos de usuario
@@ -70,4 +71,14 @@ Esta función permite reservar una mesa en el restaurante para un cliente. Para 
 
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/5b48627e-31ae-4d41-8f6a-bb0348072e21)
 
+
+## Obtener información sobre las reservas de mesas
+
+Esta función permite obtener la información acerca de las reservas realizadas en el restaurante. Para ello, se debe acceder al apartado ``Mesas reservadas``, dentro del apartado de ``Restaurante``, y la aplicación nos mostrará todas las reservas realizadas.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/09aab664-e5ab-43f7-8a27-2b9f646d6b5e)
+
+Ahora solo deberemos darle a ``Consultar reserva`` en la reserva que queramos consultar, y veremos toda la información sobre dicha reserva.
+
+![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/a57ac3f4-2132-4246-96d2-3344a086dbb9)
 
