@@ -32,6 +32,7 @@ La aplicación web destinada para el hotel Las Palmeras consta de diversas funci
     * [Obtención de mesas disponibles](#obtención-de-mesas-disponibles)
     * [Reservar mesa en el restaurante](#reservar-mesa-en-el-restaurante)
     * [Obtener información sobre las reservas de mesas](#obtener-información-sobre-las-reservas-de-mesas)
+    * [Añadir pedidos del restaurante](#añadir-pedidos-del-restaurante)
     * [Obtener pedidos realizados](#obtener-pedidos-realizados)
 
   * [Pagos](#pagos)
@@ -121,7 +122,8 @@ Tras esto, se mostrarán todas las habitaciones que concuerdan con la búsqueda 
 
 Esta función permite reservar una determinada habitación para un cliente que la necesite. Para ello, deberemos obtener las habitaciones que cumplan con los requisitos aportados por el cliente, y deberemos seleccionar una de las habitaciones pulsando el botón ``Reservar``. Ahora se deberá rellenar el formulario con los datos necesarios, y se realizará la reserva.
 
-![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/4e7acab1-7757-4520-8181-9311f11648c8)
+<img width="1440" alt="CrearReservaHabitaciones" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/fdc0563e-c34a-4276-bc0f-ef596e8b1ea3">
+
 
 ### Obtención de reservas de habitaciones
 
@@ -184,6 +186,21 @@ Ahora solo deberemos darle a ``Consultar reserva`` en la reserva que queramos co
 ![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/a57ac3f4-2132-4246-96d2-3344a086dbb9)
 
 
+### Añadir pedidos del restaurante
+
+Esta función permite añadir/registrar en la web los pedidos realizados en el restaurante. Para ello, deberemos acceder al apartado de ``Añadir pedido``, donde nos saldrán 2 opciones para añadir pedido.
+
+<img width="1440" alt="AñadirPedidoRestaurante" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/6f88308b-f73b-481f-9a9e-fbd77369818f">
+
+
+La primera opción es "Añadir pedido a pagos pendientes del huesped" es para que el pedido que se registra en la web, se le asigne a los pagos pendientes de el cliente en caso de que sea huésped del hotel, de forma que no sera necesario que que el cliente pague en el restaurante. 
+
+<img width="1440" alt="AñadirPedidoCliente" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/3580cc23-f4fd-4220-8da3-de48bf02f875">
+
+
+La segunda opción es "Añadir pedido pagado en restaurante", donde simplemente se añade el pedido sin estar asociado a ningún huésped, considerándose que se ha realizado el pago en el propio restaurante, esta es útil también para clientes que no sean huéspedes del hotel.
+
+<img width="1440" alt="AñadirPedidoPagadoRestaurante" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/e43e87cb-0b7f-4441-9bc7-3f46f11eebdc">
 
 
 
@@ -191,11 +208,13 @@ Ahora solo deberemos darle a ``Consultar reserva`` en la reserva que queramos co
 
 Esta función permite obtener los pedidos realizados en el restaurante. Para ello, deberemos acceder al apartado de ``Pedidos realizados``, donde nos saldrán todos los pedidos que han realizado los clientes.
 
-![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/a6d03f0c-0e87-408b-a5e5-4c86db7d2838)
+<img width="1438" alt="PedidosRealizados" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/aa70bb36-09c8-4131-8f2b-ea6515bc7b4c">
+
 
 Ahora deberemos seleccionar el pedido que queramos ver más en profundidad, y obtendremos todos los datos de dicho pedido.
 
-![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/8aed0257-8cc6-407b-bb27-34fb218c8ecd)
+<img width="1440" alt="DetallesPedidos" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/9b806534-6e03-4ebb-a464-7eac80d273b1">
+
 
 
 
@@ -205,11 +224,13 @@ Ahora deberemos seleccionar el pedido que queramos ver más en profundidad, y ob
 
 Esta función permite obtener los pagos pendientes de cada cliente. Para ello, deberemos acceder al apartado ``Pagos pendientes``, donde nos aparecerán todos los pagos pendientes de pagar.
 
-![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/bd49df8f-ebc7-4f9e-8131-1923563aca44)
+<img width="1440" alt="PagosPendientes" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/c419b063-6597-4184-a8ca-b2725d2fa126">
+
 
 Ahora deberemos seleccionar el cliente deseado para ver sus pagos pendientes.
 
-![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/ffbcf75b-a426-4329-80aa-3d22f1a245d6)
+<img width="1438" alt="PagoPedienteCliente" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/83295831-6a06-4bf2-9bb0-032b32564b30">
+
 
 
 ### Pagar un pago pendiente
@@ -228,12 +249,14 @@ Una vez introducidos los datos, solo deberemos confirmar el pago,
 
 Esta función permite obtener los pagos realizados de cada cliente. Para ello, deberemos acceder al apartado ``Pagos realizados``, donde nos aparecerán todos los pagos que ya se han pagado.
 
-![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/fcc4af54-2581-487f-a038-7d112268a312)
+<img width="1440" alt="PagosRealizados" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/7aff8637-d0ce-4210-8b3f-7c615141d08e">
+
 
 
 Ahora deberemos seleccionar el cliente deseado para ver sus pagos realizados.
 
-![image](https://github.com/arnaums02/Joint-Project---Grup-B/assets/114426285/0c6d8e1b-7fdd-415c-92e4-1b216a29fe84)
+<img width="1440" alt="PagosRealizadosDetalles" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/dec836a3-f121-4989-9617-737716b67028">
+
 
 
 ## Limpieza
