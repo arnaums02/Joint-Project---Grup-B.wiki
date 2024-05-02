@@ -193,12 +193,12 @@ Esta función permite añadir/registrar en la web los pedidos realizados en el r
 <img width="1440" alt="AñadirPedidoRestaurante" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/6f88308b-f73b-481f-9a9e-fbd77369818f">
 
 
-La primera opción es "Añadir pedido a pagos pendientes del huesped" es para que el pedido que se registra en la web, se le asigne a los pagos pendientes de el cliente en caso de que sea huésped del hotel, de forma que no sera necesario que que el cliente pague en el restaurante. 
+La primera opción es ``Añadir pedido a pagos pendientes del huesped`` es para que el pedido que se registra en la web, se le asigne a los pagos pendientes de el cliente en caso de que sea huésped del hotel, de forma que no sera necesario que que el cliente pague en el restaurante. 
 
 <img width="1440" alt="AñadirPedidoCliente" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/3580cc23-f4fd-4220-8da3-de48bf02f875">
 
 
-La segunda opción es "Añadir pedido pagado en restaurante", donde simplemente se añade el pedido sin estar asociado a ningún huésped, considerándose que se ha realizado el pago en el propio restaurante, esta es útil también para clientes que no sean huéspedes del hotel.
+La segunda opción es ``Añadir pedido pagado en restaurante``, donde simplemente se añade el pedido sin estar asociado a ningún huésped, considerándose que se ha realizado el pago en el propio restaurante, esta es útil también para clientes que no sean huéspedes del hotel.
 
 <img width="1440" alt="AñadirPedidoPagadoRestaurante" src="https://github.com/arnaums02/Joint-Project---Grup-B/assets/155188920/e43e87cb-0b7f-4441-9bc7-3f46f11eebdc">
 
